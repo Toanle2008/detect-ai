@@ -1,0 +1,7 @@
+{
+  "name": "Detect AI (DA)",
+  "description": "Công cụ hỗ trợ phát hiện tin giả và nội dung do AI tạo ra, thiết kế đơn giản cho mọi lứa tuổi.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
